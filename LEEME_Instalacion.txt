@@ -1,0 +1,48 @@
+﻿ACADEMIA TESERACTO · ESCUNI
+ACTUALIZACIÓN: Técnicas e instrumentos de recogida de información
+
+CONTENIDO DEL PAQUETE
+  tecnicas-recogida/
+    index.html                       (web interactiva, datos y gráficos incluidos)
+    Guia_MAER_Tecnicas_ESCUNI.pdf
+    Guia_MAER_Tecnicas_ESCUNI.docx
+
+INSTALACIÓN EN EL REPOSITORIO EXISTENTE (sin Git ni terminal)
+1. Descomprime el ZIP en tu ordenador.
+2. Abre https://github.com/academia-teseracto/escuni y entra en la rama main.
+3. En Add file > Upload files, arrastra LA CARPETA tecnicas-recogida completa.
+   En la vista previa deben aparecer tecnicas-recogida/index.html,
+   tecnicas-recogida/Guia_MAER_Tecnicas_ESCUNI.pdf y
+   tecnicas-recogida/Guia_MAER_Tecnicas_ESCUNI.docx.
+   NO sustituyas el index.html de la raíz por el index.html de la nueva asignatura.
+   Si la carga de carpetas no funciona en tu navegador, crea el archivo
+   desde la interfaz web: Add file > Create new file; escribe la ruta
+   tecnicas-recogida/index.html y pega el contenido del HTML; después, abre la
+   carpeta creada y sube ahí los dos documentos con Upload files.
+4. Commit changes en main (mensaje sugerido: Añadir combo MAER de técnicas de recogida).
+5. En la raíz del repositorio, abre el index.html EXISTENTE y pulsa el lápiz Edit.
+   Busca con Ctrl+F: </header><div id="content">
+   Es el punto de inserción comprobado en el archivo principal.
+   Si GitHub muestra los dos elementos separados por espacios o líneas, busca
+   </header> y coloca el siguiente bloque inmediatamente después de </header>,
+   siempre ANTES del <div id="content"> existente:
+
+<nav aria-label="Asignaturas ESCUNI" style="margin:0 0 16px"><a class="btn primary" href="tecnicas-recogida/">Técnicas e instrumentos de recogida de información · Combo MAER</a></nav>
+
+   No borres ningún otro elemento. De este modo, la nueva asignatura aparece
+   como un acceso adicional en el portal y se conserva la asignatura anterior.
+6. Guarda mediante Commit changes.
+7. Después de que GitHub Pages publique el cambio, verifica:
+   Portal: https://academia-teseracto.github.io/escuni/
+   Asignatura: https://academia-teseracto.github.io/escuni/tecnicas-recogida/
+   Abre el nuevo enlace, prueba una pregunta y comprueba que Portal ESCUNI vuelve
+   a la página principal. Verifica también los enlaces a Word y PDF.
+
+La aplicación no necesita paquetes ni dependencias, ni servicios externos.
+Se puede abrir index.html desde la carpeta descomprimida, en un navegador de
+escritorio, para ensayar antes de publicar; los documentos deben estar al lado.
+El progreso se guarda localmente por navegador y puede exportarse/importarse
+con un JSON, sin datos personales. No se sincroniza automáticamente.
+
+NOTA: el repositorio se consultó con acceso de lectura. La publicación efectiva
+no se ha realizado desde esta conversación; requiere permiso de escritura.
